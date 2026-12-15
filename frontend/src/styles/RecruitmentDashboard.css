@@ -1,0 +1,110 @@
+.recruitment-dashboard-container {
+    min-height: 85vh;
+    padding: 50px 7%;
+    background: #f4f7fc;
+    box-sizing: border-box;
+}
+
+.recruitment-dashboard-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.recruitment-dashboard-heading h1 {
+    color: #163b72;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.recruitment-dashboard-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+.recruitment-dashboard-message {
+    text-align: center;
+    color: #2563eb;
+    font-weight: 600;
+    margin: 25px 0;
+}
+
+.recruitment-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.recruitment-stat-card {
+    padding: 30px 20px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    border-top: 5px solid #2563eb;
+    transition: 0.3s;
+}
+
+.recruitment-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.recruitment-stat-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.recruitment-stat-card h3 {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.recruitment-stat-card h2 {
+    color: #163b72;
+    font-size: 36px;
+}
+
+.total-jobs {
+    border-top-color: #2563eb;
+}
+
+.total-applications {
+    border-top-color: #7c3aed;
+}
+
+.pending-applications {
+    border-top-color: #e5a000;
+}
+
+.accepted-applications {
+    border-top-color: #16a34a;
+}
+
+.rejected-applications {
+    border-top-color: #dc2626;
+}
+
+@media (max-width: 900px) {
+    .recruitment-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .recruitment-dashboard-container {
+        padding: 35px 15px;
+    }
+
+    .recruitment-dashboard-heading h1 {
+        font-size: 27px;
+    }
+
+    .recruitment-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recruitment-stat-card {
+        padding: 25px 15px;
+    }
+}

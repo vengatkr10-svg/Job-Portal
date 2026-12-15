@@ -1,0 +1,140 @@
+.my-profile-container {
+    min-height: 85vh;
+    padding: 45px 20px;
+    box-sizing: border-box;
+    background: #f4f7fc;
+}
+
+.my-profile-container > h1 {
+    text-align: center;
+    color: #163b72;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.profile-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.profile-user-card,
+.profile-form-card {
+    width: 90%;
+    max-width: 550px;
+    margin: 0 auto 25px;
+    padding: 30px;
+    box-sizing: border-box;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.profile-user-card {
+    text-align: center;
+}
+
+.profile-avatar {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #2563eb;
+    color: white;
+    border-radius: 50%;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.profile-user-card h2 {
+    color: #163b72;
+    margin-bottom: 20px;
+}
+
+.profile-user-details {
+    text-align: left;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.profile-user-details p {
+    color: #555;
+    margin: 12px 0;
+}
+
+.profile-form-card h2 {
+    color: #163b72;
+    font-size: 23px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.profile-form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.profile-form-group label {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.profile-form-group input,
+.profile-form-group textarea {
+    width: 100%;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+}
+
+.profile-form-group input:focus,
+.profile-form-group textarea:focus {
+    border-color: #2563eb;
+}
+
+.profile-form-card button {
+    width: 100%;
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.profile-form-card button:hover {
+    background: #163b72;
+}
+
+.profile-message {
+    text-align: center;
+    color: #168653;
+    margin-top: 18px;
+    font-weight: 500;
+}
+
+@media(max-width: 500px) {
+    .my-profile-container {
+        padding: 30px 10px;
+    }
+
+    .my-profile-container > h1 {
+        font-size: 27px;
+    }
+
+    .profile-user-card,
+    .profile-form-card {
+        width: 95%;
+        padding: 22px 18px;
+    }
+}

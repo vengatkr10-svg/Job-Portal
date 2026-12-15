@@ -1,0 +1,117 @@
+.home-container {
+    width: 100%;
+    min-height: 85vh;
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #eaf2ff, #f8fbff);
+    box-sizing: border-box;
+}
+
+/* Main Heading */
+.home-container h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #163b72;
+    margin-bottom: 15px;
+}
+
+/* Subtitle */
+.home-container > p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Search Box */
+.search-box {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Input Fields */
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #2563eb;
+}
+
+/* Search Button */
+.search-box button {
+    padding: 15px 30px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #163b72;
+}
+
+/* Description Section */
+.home-description {
+    max-width: 750px;
+    margin: 80px auto 0;
+}
+
+.home-description h2 {
+    font-size: 30px;
+    color: #163b72;
+    margin-bottom: 20px;
+}
+
+.home-description p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .home-container {
+        padding: 55px 15px;
+    }
+
+    .home-container h1 {
+        font-size: 32px;
+    }
+
+    .home-container > p {
+        font-size: 16px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .home-description {
+        margin-top: 55px;
+    }
+
+    .home-description h2 {
+        font-size: 24px;
+    }
+}

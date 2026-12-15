@@ -1,0 +1,130 @@
+.recruiter-dashboard {
+    width: 100%;
+    min-height: 85vh;
+    padding: 55px 7%;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #f4f7fc, #eaf2ff);
+    text-align: center;
+}
+
+.recruiter-dashboard h1 {
+    color: #163b72;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.recruiter-dashboard > p {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 45px;
+    line-height: 1.6;
+}
+
+/* Dashboard Cards */
+
+.recruiter-dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    width: 100%;
+    margin: auto;
+}
+
+.recruiter-card {
+    padding: 35px 20px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+.recruiter-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.recruiter-card h3 {
+    color: #163b72;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.recruiter-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* Buttons */
+
+.recruiter-card a {
+    text-decoration: none;
+}
+
+.recruiter-card button {
+    padding: 12px 22px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.recruiter-card button:hover {
+    background: #163b72;
+}
+
+/* Tablet View */
+
+@media (max-width: 900px) {
+    .recruiter-dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+/* Mobile View */
+
+@media (max-width: 600px) {
+    .recruiter-dashboard {
+        padding: 40px 15px;
+    }
+
+    .recruiter-dashboard h1 {
+        font-size: 28px;
+    }
+
+    .recruiter-dashboard > p {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .recruiter-dashboard-cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .recruiter-card {
+        padding: 28px 18px;
+    }
+
+    .recruiter-card h3 {
+        font-size: 20px;
+    }
+
+    .recruiter-card p {
+        font-size: 14px;
+    }
+
+    .recruiter-card button {
+        width: 100%;
+        padding: 13px;
+    }
+}

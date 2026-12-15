@@ -1,0 +1,64 @@
+.recruiter-register-container {
+    width: 90%;
+    max-width: 450px;
+    margin: 55px auto;
+    padding: 35px;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.10);
+    text-align: center;
+}
+
+.recruiter-register-container h2 {
+    color: #163b72;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+.recruiter-register-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.recruiter-register-container input {
+    width: 100%;
+    padding: 14px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+.recruiter-register-container input:focus {
+    border-color: #2563eb;
+}
+
+.recruiter-register-container button {
+    padding: 14px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.recruiter-register-container button:hover {
+    background-color: #163b72;
+}
+
+.recruiter-register-container p {
+    margin-top: 20px;
+    color: #2563eb;
+}
+
+@media (max-width: 480px) {
+    .recruiter-register-container {
+        margin: 35px auto;
+        padding: 25px 20px;
+    }
+}

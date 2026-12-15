@@ -1,0 +1,171 @@
+.view-applications-container {
+    min-height: 85vh;
+    padding: 45px 7%;
+    background: #f4f7fc;
+    box-sizing: border-box;
+}
+
+.view-applications-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.view-applications-heading h1 {
+    color: #163b72;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.view-applications-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+.applications-message {
+    text-align: center;
+    color: #2563eb;
+    font-weight: 600;
+    margin: 20px 0;
+    overflow-wrap: anywhere;
+}
+
+.applications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.application-card {
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.application-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.application-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.application-card-header h3 {
+    color: #163b72;
+    font-size: 20px;
+}
+
+.application-status {
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.application-status.pending {
+    background: #fff4d6;
+    color: #a66b00;
+}
+
+.application-status.accepted {
+    background: #e3f8eb;
+    color: #168344;
+}
+
+.application-status.rejected {
+    background: #ffe5e5;
+    color: #d32f2f;
+}
+
+.application-details {
+    padding: 15px;
+    background: #f4f7fc;
+    border-radius: 8px;
+}
+
+.application-details p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.application-details p:last-child {
+    margin-bottom: 0;
+}
+
+.application-details strong {
+    color: #333;
+}
+
+.application-update {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.application-update label {
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.application-update select {
+    padding: 12px;
+    border: 1px solid #d5dce8;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+.application-update select:focus {
+    border-color: #2563eb;
+}
+
+.application-update button {
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.application-update button:hover {
+    background: #163b72;
+}
+
+@media (max-width: 750px) {
+    .applications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .view-applications-heading h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .view-applications-container {
+        padding: 30px 15px;
+    }
+
+    .application-card {
+        padding: 18px;
+    }
+
+    .application-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

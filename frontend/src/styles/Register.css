@@ -1,0 +1,58 @@
+.register-container {
+    width: 90%;
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 40px 30px;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.10);
+    text-align: center;
+}
+
+.register-container h2 {
+    color: #163b72;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.register-container p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.register-options {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.register-options a {
+    text-decoration: none;
+}
+
+.register-options button {
+    width: 100%;
+    padding: 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-options button:hover {
+    background-color: #163b72;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+    .register-container {
+        margin: 45px auto;
+        padding: 30px 20px;
+    }
+}

@@ -1,0 +1,76 @@
+.seeker-dashboard {
+    min-height: 85vh;
+    padding: 55px 7%;
+    box-sizing: border-box;
+    background-color: #f4f7fc;
+    text-align: center;
+}
+
+.seeker-dashboard h1 {
+    color: #163b72;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.seeker-dashboard > p {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 45px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.dashboard-card {
+    padding: 30px 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.dashboard-card h3 {
+    color: #163b72;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+.dashboard-card button {
+    padding: 12px 24px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.dashboard-card button:hover {
+    background-color: #163b72;
+}
+
+@media (max-width: 650px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .seeker-dashboard h1 {
+        font-size: 27px;
+    }
+}

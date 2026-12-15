@@ -1,0 +1,67 @@
+.header {
+    width: 100%;
+    min-height: 70px;
+    padding: 0 7%;
+    box-sizing: border-box;
+    background-color: #163b72;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.header-brand {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Navigation Links */
+.header-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.header-links a:hover {
+    color: #bcd5ff;
+}
+
+/* Logout Button */
+.header-links button {
+    padding: 10px 22px;
+    background-color: white;
+    color: #163b72;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.header-links button:hover {
+    background-color: #dce8ff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .header {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

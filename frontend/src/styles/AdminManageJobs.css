@@ -1,0 +1,98 @@
+.admin-manage-jobs {
+    min-height: 85vh;
+    padding: 50px 7%;
+    box-sizing: border-box;
+    background: #f4f7fc;
+}
+
+.admin-manage-jobs h1 {
+    text-align: center;
+    color: #163b72;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.admin-jobs-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.admin-jobs-message {
+    text-align: center;
+    color: #2563eb;
+    font-weight: 500;
+}
+
+.admin-jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.admin-job-card {
+    padding: 28px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.admin-job-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.admin-job-card h3 {
+    color: #163b72;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.admin-job-card > p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.admin-job-card strong {
+    color: #333;
+}
+
+.admin-job-description {
+    margin-top: 18px;
+    padding: 15px;
+    background: #f4f7fc;
+    border-radius: 8px;
+    color: #333;
+}
+
+.admin-job-description p {
+    color: #666;
+    line-height: 1.7;
+    margin-top: 8px;
+}
+
+@media(max-width: 750px) {
+    .admin-jobs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-manage-jobs h1 {
+        font-size: 27px;
+    }
+}
+
+@media(max-width: 480px) {
+    .admin-manage-jobs {
+        padding: 35px 15px;
+    }
+
+    .admin-job-card {
+        padding: 20px;
+    }
+}

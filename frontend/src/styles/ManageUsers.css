@@ -1,0 +1,94 @@
+.manage-users-container {
+    min-height: 85vh;
+    padding: 50px 7%;
+    box-sizing: border-box;
+    background: #f4f7fc;
+}
+
+.manage-users-container h1 {
+    text-align: center;
+    color: #163b72;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.manage-users-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.manage-users-message {
+    text-align: center;
+    color: #2563eb;
+    font-weight: 500;
+}
+
+.users-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.users-table th {
+    background: #163b72;
+    color: white;
+    padding: 17px;
+    text-align: left;
+    font-size: 15px;
+}
+
+.users-table td {
+    padding: 17px;
+    border-bottom: 1px solid #eee;
+    color: #444;
+    font-size: 15px;
+}
+
+.users-table tbody tr:hover {
+    background: #f1f6ff;
+}
+
+.user-role {
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 20px;
+    background: #e3edff;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.user-role.admin {
+    background: #e8e2ff;
+    color: #6335b5;
+}
+
+.user-role.recruiter {
+    background: #e0f7ed;
+    color: #168653;
+}
+
+.user-role.jobseeker {
+    background: #fff1d9;
+    color: #b7791f;
+}
+
+@media(max-width: 600px) {
+    .manage-users-container {
+        padding: 35px 15px;
+    }
+
+    .manage-users-container h1 {
+        font-size: 27px;
+    }
+}

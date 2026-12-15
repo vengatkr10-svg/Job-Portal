@@ -1,0 +1,112 @@
+.upload-resume-container {
+    min-height: 85vh;
+    padding: 60px 20px;
+    background: #f4f7fc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.upload-resume-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.upload-resume-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.upload-resume-card h1 {
+    color: #163b72;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.upload-resume-subtitle {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.resume-file-section {
+    padding: 25px;
+    background: #f4f7fc;
+    border: 2px dashed #b7c9e8;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.resume-file-section label {
+    display: block;
+    color: #163b72;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.resume-file-section input {
+    width: 100%;
+    font-size: 14px;
+}
+
+.selected-resume {
+    color: #168344;
+    font-size: 13px;
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+.upload-resume-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-resume-button:hover {
+    background: #163b72;
+}
+
+.upload-resume-message {
+    margin-top: 20px;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.resume-note {
+    margin-top: 20px;
+    color: #888;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .upload-resume-container {
+        padding: 30px 15px;
+    }
+
+    .upload-resume-card {
+        padding: 25px 18px;
+    }
+
+    .upload-resume-card h1 {
+        font-size: 27px;
+    }
+}

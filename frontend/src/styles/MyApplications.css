@@ -1,0 +1,128 @@
+.my-applications-container {
+    min-height: 85vh;
+    padding: 45px 7%;
+    background: #f4f7fc;
+    box-sizing: border-box;
+}
+
+.my-applications-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.my-applications-heading h1 {
+    color: #163b72;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.my-applications-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+.my-applications-message {
+    text-align: center;
+    color: #2563eb;
+    font-weight: 600;
+    margin: 25px 0;
+}
+
+.my-applications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.my-application-card {
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.my-application-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.my-application-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.my-application-header h3 {
+    color: #163b72;
+    font-size: 20px;
+}
+
+.my-application-status {
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.my-application-status.pending {
+    background: #fff4d6;
+    color: #a66b00;
+}
+
+.my-application-status.accepted {
+    background: #e3f8eb;
+    color: #168344;
+}
+
+.my-application-status.rejected {
+    background: #ffe5e5;
+    color: #d32f2f;
+}
+
+.my-application-details {
+    padding: 16px;
+    background: #f4f7fc;
+    border-radius: 8px;
+}
+
+.my-application-details p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.my-application-details p:last-child {
+    margin-bottom: 0;
+}
+
+.my-application-details strong {
+    color: #333;
+}
+
+@media (max-width: 750px) {
+    .my-applications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .my-applications-heading h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .my-applications-container {
+        padding: 30px 15px;
+    }
+
+    .my-application-card {
+        padding: 18px;
+    }
+
+    .my-application-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
